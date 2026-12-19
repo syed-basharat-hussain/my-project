@@ -1,9 +1,9 @@
 import React from 'react'
-
+import Card from '../component/card'
 function Rooms() {
   return (
     <div>
-      room
+      <Card />
     </div>
   )
 }
