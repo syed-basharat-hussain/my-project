@@ -1,12 +1,12 @@
 import React from 'react'
 import Title from '../component/Title'
-import card from '../component/card';
+import Card from '../component/card'
 
 function Gallery() {
   return (
     <div>
       <Title />
-      <card/>
+      <Card/>
     </div>
   )
 }
